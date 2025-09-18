@@ -1,46 +1,34 @@
-# 🏋️ Solo Leveling Fitness
+# Solo Leveling Fitness
 
-**Solo Leveling Fitness** este o aplicație full-stack (React + Node.js + MongoDB) ce îmbină exercițiile fizice reale cu elemente de **gamificare** inspirate din universul *Solo Leveling*. Scopul este de a motiva utilizatorii să ducă un stil de viață activ, transformând progresul fizic în experiențe de joc.
-
----
-
-## 🚀 Funcționalități principale
-
-- ✅ **Questuri zilnice & săptămânale** (flotări, plank, abdomene etc.), resetate automat.  
-- 🆙 **Upgrade caracter**: bonusuri de HP și Damage în funcție de progres.  
-- 🥗 **Plan nutrițional personalizat** generat cu AI (OpenAI API).  
-- 🕹️ **Dungeon Game** – luptă interactivă cu animații (Phaser.js).  
-- 👤 **Profil utilizator** cu avatar, progres și istoric de questuri.  
-- 🔑 **Autentificare și înregistrare securizată** (JWT + bcrypt).  
+**Solo Leveling Fitness** is a full-stack application (React + Node.js + MongoDB) that combines real physical exercises with **gamification** elements inspired by the *Solo Leveling* universe. Its purpose is to motivate users to maintain an active lifestyle by turning physical progress into gaming experiences.
 
 ---
 
-## 🖼️ Capturi de ecran
+## Main Features
 
-*(adaugă imagini din aplicație aici: pagina de login, quests, dungeon, nutriție etc.)*
+- **Daily & weekly quests** (push-ups, plank, sit-ups, etc.), automatically reset.  
+- **Character upgrade**: HP and Damage bonuses based on progress.  
+- **Personalized nutrition plan** generated with AI (OpenAI API).  
+- **Dungeon Game** – interactive battles with animations (Phaser.js).  
+- **User profile** with avatar, progress, and quest history.  
+- **Secure authentication and registration** (JWT + bcrypt).  
 
 ---
 
-## 🛠️ Tehnologii utilizate
+## Technologies Used
 
 ### Frontend
 - React + React Router  
-- Axios (pentru API calls)  
-- Phaser.js (mini-jocuri și animații)  
-- CSS custom  
+- Axios (for API calls)  
+- Phaser.js (mini-games and animations)  
+- Custom CSS  
 
 ### Backend
 - Node.js + Express  
 - MongoDB + Mongoose  
-- JWT pentru autentificare  
-- bcrypt pentru securizarea parolelor  
-- OpenAI API (planuri nutriționale generate AI)  
+- JWT for authentication  
+- bcrypt for password security  
+- OpenAI API (AI-generated nutrition plans)  
 
----
 
-## ⚙️ Instalare și rulare locală
 
-### 1. Clonează repo-ul
-```bash
-git clone https://github.com/DariusTrica0/Solo-Leveling.git
-cd Solo-Leveling
